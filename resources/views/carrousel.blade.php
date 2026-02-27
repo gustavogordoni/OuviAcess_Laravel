@@ -17,7 +17,7 @@
                         <p class="text-light">Sabe de algum local que está necessitando de <br> elementos que promovam a
                             acessibilidade?</p>
                         <p class="text-light"><a class="btn btn-lg btn-primary rounded-pill"
-                                href="requerimento.php">Sugira!</a></p>
+                                href="{{ route('request') }}">Sugira!</a></p>
                     </div>
                 </div>
             </div>
@@ -47,7 +47,7 @@
                         <p class="text-light">Conhece alguma rampa de acesso, <br> piso tátil, ou
                             corrimão deteriorado?</p>
                         <p class="text-light"><a class="btn btn-lg btn-primary rounded-pill"
-                                href="requerimento.php">Denuncie!</a></p>
+                                href="{{ route('request') }}">Denuncie!</a></p>
                     </div>
                 </div>
             </div>
